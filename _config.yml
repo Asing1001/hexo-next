@@ -117,14 +117,15 @@ index_with_subtitle: false
 # Value before `||` delimeter is the target link.
 # Value after `||` delimeter is the name of FontAwesome icon. If icon (with or without delimeter) is not specified, question icon will be loaded.
 menu:
-  home: / || home
+  # home: / || home
   #about: /about/ || user
-  tags: /tags/ || tags
+  # tags: /tags/ || tags
   #categories: /categories/ || th
-  timeline: /timeline/ || archive
+  Career Coach: /career-coach/ || comment
   #schedule: /schedule/ || calendar
   portfolio: /portfolio/ || book
   # service: /service/ || comment
+  # timeline: /timeline/ || archive
   #sitemap: /sitemap.xml || sitemap
   #commonweal: /404/ || heartbeat
 
