@@ -78,7 +78,7 @@ state:
   categories: categories
 
 search:
-  placeholder: Searching...
+  placeholder: Search for Posts
 
 cheers:
   um: Um..
