@@ -1,5 +1,6 @@
 {% if theme.local_search.enable %}
   <script type="text/javascript">
+    window.addEventListener('DOMContentLoaded', function() {
     // Popup Window;
     var isfetched = false;
     var isXml = true;
@@ -376,5 +377,6 @@
         }
       }
     })();
+    });
   </script>
 {% endif %}
